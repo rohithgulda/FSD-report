@@ -1,0 +1,9 @@
+node_modules/
+frontend/node_modules/
+.env
+uploads/*
+!uploads/.gitkeep
+frontend/build/
+dist/
+.DS_Store
+Thumbs.db
